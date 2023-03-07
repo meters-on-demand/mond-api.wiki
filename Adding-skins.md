@@ -19,6 +19,8 @@ SkinName="Meters on Demand"
 
 You must make a release on GitHub and add your .rmskin package as a release asset. Otherwise MonD will not accept the repository into the database. If you already have a release with an .rmskin package, you do not need to make a new one.
 
+![release example](https://user-images.githubusercontent.com/93496808/223495488-eab7c989-1d0d-4930-bc07-de038a280f21.png)
+
 # 3. Setting up the webhook
 
 To let MonD know you want to add your skin, set up a webhook from your repository settings. It should send all events (or just the "Release" event) to `https://mond.amv.tools/webhooks/github` **as JSON**.
