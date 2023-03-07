@@ -1,18 +1,24 @@
-# GET /skins
+# How to consume the MonD API
 
-How to consume the /skins API
+How to get and search skins in the MonD skins database.
 
-# Data structure
+# Data structure:
 
-The structure of a Skin object returned by the API is defined in the [Skin schema](https://github.com/meters-on-demand/mond-api/blob/main/models/Skin.js#LL4-L18). 
+The structure of a Skin object returned by the API is defined in the [Skin schema](https://github.com/meters-on-demand/mond-api/blob/main/models/Skin.js#LL4-L19). 
+
+# All skins
+
+To get all skins, `GET` https://mond.amv.tools/skins
 
 # Searching
 
-All of the fields of the schema are searchable through the API: `?field=value`
+All of the fields are searchable: `?field=value`
 
 To search nested fields like the repository owners name, use dot notation: `?owner.name=reisir`
 
 You can also search with a regex pattern: `?full_name=/.*?mond/`
+
+See [example requests](#example-requests) for more detailed examples.
 
 # Options
 
