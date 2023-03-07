@@ -1,14 +1,18 @@
-How to consume the /skins API
-
 # GET /skins
 
-Example request: 
+How to consume the /skins API
 
-```sh
-curl https://mond.amv.tools/skins?direction=ascending&sort=updatedAt&full_name=/reis/
-```
+# Data structure
 
-Returns all skins where `full_name` includes "reis", sorted from oldest to newest update.
+The structure of a Skin object returned by the API is defined in the [Skin schema](https://github.com/meters-on-demand/mond-api/blob/main/models/Skin.js)
+
+# Searching
+
+All of the fields of the schema are searchable through the API: `?field=value`
+
+To search nested fields like the repository owners name, use dot notation: `?owner.name=reisir`
+
+You can also search with a regex pattern: `?full_name=/.*?mond/`
 
 # Options
 
@@ -19,7 +23,29 @@ Available options. Usage: `?option=value&option=value&option=value` etc.
 |sort|a field name|which property to sort by|_id|
 |direction|ascending \| descending|which direction to sort|descending|
 |limit|positive integer|limits the amount of skins returned|0|
-|skip|positive integer|combine with limit to paginate|0|
+|skip|positive integer|how many results to skip|0|
 
+## Pagination
 
+`limit` and `skip` can be combined to paginate the results. If you want `n` results per page, set `limit` to `n` and `skip` to `n * page` where page is the current page, starting from 0.
+
+# Example requests
+
+All skins by a specific user
+
+```sh
+curl https://mond.amv.tools/skins?owner.name=reisir
+```
+
+All skins with the topic #visualizer
+
+```sh
+curl https://mond.amv.tools/skins?topics=visualizer
+```
+
+Get the 5th page of all skins sorted by the latest update, with 10 items per page.
+
+```sh
+curl https://mond.amv.tools/skins?sort=updatedAt&limit=10&skip=40
+```
 
