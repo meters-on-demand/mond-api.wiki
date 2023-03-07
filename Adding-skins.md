@@ -16,7 +16,12 @@ Replace "Meters on Demand" with the name of your skins folder. It must be the na
 
 ```ini
 [MonD]
+; The name of the skin folder. Used for detecting if the skin is installed.
+; !! REQUIRED !!
 SkinName=Meters on Demand
+; The preview image of your skin.
+; Should ideally be the GitHub social preview image or at least have the same dimensions (1280×640)
+PreviewImage=https://repository-images.githubusercontent.com/601636170/25834e41-d86e-4f2a-809c-441ab80c2a8a
 ```
 
 # 2. Making a release
@@ -61,6 +66,9 @@ From the skin `reisir/mondtholomew`
 ; REQUIRED! The name of the skin folder. Used for detecting if the skin is installed.
 ; You can use [!WriteKeyValue "MonD" "SkinName" "[#ROOTCONFIG]" "#@#mond.inc"] to write it automatically.
 SkinName=Mondtholomew
+; The preview image of your skin.
+; Should ideally be the GitHub social preview image or at least have the same dimensions (1280×640)
+PreviewImage=https://repository-images.githubusercontent.com/523792040/c634e70f-884a-4412-863a-d66cd4e2f80f
 ; The name you want to be credited as.
 ; If blank, GitHub username will be used.
 Author=Reisir
