@@ -22,7 +22,7 @@ See [example requests](#example-requests) for more detailed examples.
 
 # Options
 
-Available options. Usage: `?option=value&option=value&option=value` etc.
+Available options. Usage: `?option=value`
 
 |option|values|description|default|
 |--|--|--|--|
