@@ -12,7 +12,9 @@ You must include a MonD.inc file in your skins @Resources folder. This file shou
 
 ## Minimal MonD.inc file:
 
-Replace "Meters on Demand" with the name of your skins folder. It must be the name of the actual FOLDER under #SKINSPATH#. See the [full example file](#full-mondinc-file-example) for an automated way to write the right value.
+The file must contain [MonD] and SkinName with the name of your skins folder. It must be the name of the actual FOLDER under #SKINSPATH#. See the [full example file](#full-mondinc-file-example) for an automated way to write the right value. Only the SkinName is required.
+
+You can also provide a PreviewImage value with an url to the preview image of your skin. 
 
 ```ini
 [MonD]
