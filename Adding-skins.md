@@ -8,11 +8,11 @@ You must include a MonD.inc file in your skins @Resources folder. This file shou
 
 ## Minimal MonD.inc file:
 
-Replace "Meters on Demand" with the name of your skins folder. It must be the name of the actual FOLDER under #SKINSPATH#. See the [full example file](#full-mondinc-file-example) at the bottom for instructions on how to write it automatically.
+Replace "Meters on Demand" with the name of your skins folder. It must be the name of the actual FOLDER under #SKINSPATH#. See the [full example file](#full-mondinc-file-example) for an automated way to write the right value.
 
 ```ini
 [MonD]
-SkinName="Meters on Demand"
+SkinName=Meters on Demand
 ```
 
 # 2. Making a release
