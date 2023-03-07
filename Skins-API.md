@@ -4,7 +4,7 @@ How to consume the /skins API
 
 # Data structure
 
-The structure of a Skin object returned by the API is defined in the [Skin schema](https://github.com/meters-on-demand/mond-api/blob/main/models/Skin.js)
+The structure of a Skin object returned by the API is defined in the [Skin schema](https://github.com/meters-on-demand/mond-api/blob/main/models/Skin.js#LL4-L18). 
 
 # Searching
 
