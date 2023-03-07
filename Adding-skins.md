@@ -2,7 +2,7 @@
 
 How to add your skin to MonD, the Rainmeter Package Manager.
 
-# MonD.inc
+# 1. MonD.inc
 
 You must include a `MonD.inc` file in your skins `@Resources` folder. This file should contain a section called `[MonD]` and an option called `SkinName` with the name of your skins folder as the value. See the example files at the bottom. Only `SkinName` is required. Everything else is optional.
 
@@ -15,13 +15,15 @@ Replace `Meters on Demand` with the name of your skins folder. This is not the s
 SkinName="Meters on Demand"
 ```
 
-# Making a release
+# 2. Making a release
 
-You must make a release on GitHub and add your .rmskin package as a release asset. Otherwise MonD will not accept the repository into the database.
+You must make a release on GitHub and add your .rmskin package as a release asset. Otherwise MonD will not accept the repository into the database. If you already have a release with an .rmskin package, you do not need to make a new one.
 
-# Setting up the webhook
+# 3. Setting up the webhook
 
-To let MonD know of your skin, set up a webhook from your repository settings. It should send all events (or just the "Release" event) to `https://mond.amv.tools/webhooks/github` as JSON.
+To let MonD know you want to add your skin, set up a webhook from your repository settings. It should send all events (or just the "Release" event) to `https://mond.amv.tools/webhooks/github` **as JSON**.
+
+![example webhook configuration](https://user-images.githubusercontent.com/93496808/223495095-8bbcd8ac-8792-419a-ac4d-abd2866cb222.png)
 
 Once your create the webhook, GitHub will ping the MonD API, and your skin will be added.
 
