@@ -31,7 +31,13 @@ Example release:
 
 To let MonD know you want to add your skin, set up a [webhook](https://docs.github.com/en/webhooks-and-events/webhooks/creating-webhooks#setting-up-a-webhook) from your repository settings. It should send all events (or just the "Release" event) to `https://mond.amv.tools/webhooks/github` **as JSON**.
 
-Example webhook configuration:
+## Webhook configuration: 
+
+Payload URL: `https://mond.amv.tools/webhooks/github`
+
+Content Type: `application/json`
+
+Which events?: `Send me everything.`
 
 ![example webhook configuration](https://user-images.githubusercontent.com/93496808/223495095-8bbcd8ac-8792-419a-ac4d-abd2866cb222.png)
 
