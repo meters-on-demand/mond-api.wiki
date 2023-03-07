@@ -1,5 +1,3 @@
-# Adding skins
-
 Include a `MonD.inc` (CAsE sEnSItiVe) file in your skins `@Resources` directory and push it to GitHub. The file should contain a section called `[MonD]` and an option called `SkinName` with the name of your skins folder. See the example file at the bottom. Only `[MonD] SkinName` is required. Everything else is optional.
 
 Set up a webhook from your repository settings. It should post all events to `https://mond.amv.tools/webhooks/github` as JSON.
