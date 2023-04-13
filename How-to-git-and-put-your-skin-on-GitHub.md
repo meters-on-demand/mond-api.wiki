@@ -14,11 +14,11 @@ Log into your GitHub account and make a new repository with the name of your ski
 
 When you make the GitHub repository, don't "Add a README file" and you'll see the commands for the next part. 
 
-Also, if you have already made a GitHub repository for your skin previously and failed to link it to your local repository, added a README file, or did something else wrong, just delete it from its settings tab and make a new one.
+If you have already made a GitHub repository for your skin previously and failed to link it to your local repository, added a README file, or did something else wrong, just delete it from its settings tab and make a new one.
 
 # Local repository
 
-To push your skin to GitHub, you first need a local repository. Open a terminal in your skins folder and run these commands:
+To push your skin to GitHub, you first need to make it a local repository. Open a terminal in your skins folder (at #ROOTCONFIGPATH#, Skins\YourSkin) and run these commands:
 
 ```sh
 git init
