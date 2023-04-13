@@ -1,6 +1,6 @@
-This guide uses `git` on the command line, you may also use [GitHub Desktop](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/creating-your-first-repository-using-github-desktop). 
+This guide uses `git` on the command line, you may also use [GitHub Desktop](https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/overview/creating-your-first-repository-using-github-desktop). GitHub also has an [official guide]([GitHub's official guide](https://docs.github.com/en/get-started/quickstart/hello-world) on how to make repositories and releases.
 
-If you use GitHub Desktop to make and upload your repository, you can skip to [](#adding-mond.inc)
+If you use GitHub Desktop to make and upload your repository, you can skip to the next step, [Adding skins](https://github.com/meters-on-demand/mond-api/wiki/Adding-skins)
 
 # Prerequisites 
 
