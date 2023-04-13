@@ -2,11 +2,11 @@
 
 How to add your skin to MonD, the Rainmeter Package Manager.
 
-# 0. GitHub
+# GitHub
 
-Your skin must be on GitHub. MonD uses GitHubs APIs to fetch information about your skin and its releases. If you've never used `git` or GitHub before, here's [GitHub's official guide](https://docs.github.com/en/get-started/quickstart/hello-world). Once you know how to make a repository and publish it on GitHub, you should make your skins root directory (#ROOTCONFIGPATH#) a git repository and publish it on GitHub. 
+Your skin must be on GitHub so MonD can find it and receive updates. See [How to git](https://github.com/meters-on-demand/mond-api/wiki/How-to-git-and-put-your-skin-on-GitHub) and upload your skin to GitHub.
 
-# 1. MonD.inc
+# MonD.inc
 
 You must include a MonD.inc file in your skins @Resources folder. This file should contain a section called **[MonD]** and an option called **SkinName** with the name of your skins folder as the value. Only _**SkinName** is required_. Everything else is optional.
 
@@ -26,7 +26,7 @@ SkinName=Meters on Demand
 PreviewImage=https://repository-images.githubusercontent.com/601636170/25834e41-d86e-4f2a-809c-441ab80c2a8a
 ```
 
-# 2. Making a release
+# Making a release
 
 You must [create a release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release) and add your .rmskin package as a release asset. Otherwise MonD will not accept the repository into the database. If you already have a release with an .rmskin package, you do not need to make a new one.
 
@@ -34,7 +34,7 @@ Example release:
 
 ![release example](https://user-images.githubusercontent.com/93496808/223495488-eab7c989-1d0d-4930-bc07-de038a280f21.png)
 
-# 3. Setting up the webhook
+# Setting up the webhook
 
 To let MonD know you want to add your skin, set up a [webhook](https://docs.github.com/en/webhooks-and-events/webhooks/creating-webhooks#setting-up-a-webhook) from your repository settings. It should send all events (or just the "Release" event) to `https://mond.amv.tools/webhooks/github` **as JSON**.
 
