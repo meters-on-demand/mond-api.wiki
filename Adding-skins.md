@@ -49,11 +49,11 @@ If you want Meters on Demand to fetch your new releases near instantly, you can 
 
 Webhook configuration:
 
-| Field         | Value                                  |
-| ------------- | -------------------------------------- |
-| Payload URL   | https://mond.amv.tools/webhooks/github |
-| Content type  | application/json                       |
-| Which events? | Send me **everything**                 |
+| Field         | Value                                    |
+| ------------- | ---------------------------------------- |
+| Payload URL   | `https://mond.amv.tools/webhooks/github` |
+| Content type  | application/json                         |
+| Which events? | Send me **everything**                   |
 
 Example configuration: 
 
