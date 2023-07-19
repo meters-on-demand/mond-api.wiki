@@ -42,5 +42,5 @@ Go back on GitHub and refresh your repository page, it should show all of your s
 
 # Adding your repository to MonD 
 
-See [Adding skins](https://github.com/meters-on-demand/mond-api/wiki/Adding-skins) to add your skin to the MonD database and how to set up a webhook for MonD to automatically receive your releases.
+Add the #rainmeter-skin [topic](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics) to your repository. Then if your skin has a release with an .rmskin in it, it will eventually be added to Meters on Demand. See [Adding skins](https://github.com/meters-on-demand/mond-api/wiki/Adding-skins) to learn how to customize and / or make the process faster.
 
