@@ -6,7 +6,7 @@ How to add your skin to MonD, the Rainmeter Package Manager.
 
 - Your skin must be on GitHub
   - See [How to git](https://github.com/meters-on-demand/mond-api/wiki/How-to-git-and-put-your-skin-on-GitHub) to learn how to upload your skin to GitHub.
-- The repository must have the #rainmeter-skin topic so the Meters on Demand API can find it.
+- The repository must have either the #rainmeter, #rainmeter-skin or #rmskin topic so the Meters on Demand API can find it.
   - See [Classifying your repository with topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 - The GitHub repository must have a release with an .rmskin package in it. See [Managing releases in a repository](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) to learn how to make and manage releases.
   - You can use the [Meters on Demand cli](https://github.com/meters-on-demand/cli) to create an .rmskin package automatically. See the [Package guide](https://github.com/meters-on-demand/cli/wiki/Package) to learn how to use the `mond package` command.
