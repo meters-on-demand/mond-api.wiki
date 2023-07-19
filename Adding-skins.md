@@ -11,7 +11,9 @@ How to add your skin to MonD, the Rainmeter Package Manager.
 - The GitHub repository must have a release with an .rmskin package in it. See [Managing releases in a repository](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) to learn how to make and manage releases.
   - You can use the [Meters on Demand cli](https://github.com/meters-on-demand/cli) to create an .rmskin package automatically. See the [Package guide](https://github.com/meters-on-demand/cli/wiki/Package) to learn how to use the `mond package` command.
 
-Example of a valid release:
+Once you've made your repo, added the topic and made a release your skin will be added to the Meters on Demand database on average in 12 hours (the API scrapes GitHub once a day). See the optional steps if you want your skin and new releases to be added faster.
+
+## Example of a valid release:
 
 [![release example](https://user-images.githubusercontent.com/93496808/223495488-eab7c989-1d0d-4930-bc07-de038a280f21.png)](https://github.com/reisir/mondtholomew/releases/tag/v1.2.3)
 
