@@ -59,7 +59,7 @@ Webhook configuration:
 
 Example configuration: 
 
-![example webhook configuration](https://user-images.githubusercontent.com/93496808/223495095-8bbcd8ac-8792-419a-ac4d-abd2866cb222.png)
+![example webhook configuration](https://github.com/meters-on-demand/mond-api/assets/93496808/9b029e29-7847-4544-a3c6-d0d0395b5507)
 
 # Need help? 
 
