@@ -53,7 +53,7 @@ Webhook configuration:
 
 | Field         | Value                                    |
 | ------------- | ---------------------------------------- |
-| Payload URL   | `https://mond.amv.tools/webhooks/github` |
+| Payload URL   | `https://api.rainmeter.skin/webhooks/github` |
 | Content type  | application/json                         |
 | Which events? | Send me **everything**                   |
 
